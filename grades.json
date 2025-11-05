@@ -1,0 +1,19 @@
+[
+    {
+        "id": 1,
+        "name": "vedha",
+        "subjects": {
+            "maths": 80.0,
+            "english": 70.0,
+            "social": 85.0
+        }
+    },
+    {
+        "id": 2,
+        "name": "lakshmi",
+        "subjects": {
+            "maths": 99.0,
+            "english": 90.0
+        }
+    }
+]
